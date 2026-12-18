@@ -69,4 +69,4 @@ After a run, processed tables and figures are written locally to `cgm_pipeline/d
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). See [LICENSE](LICENSE).
